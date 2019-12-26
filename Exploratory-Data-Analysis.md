@@ -1,0 +1,5 @@
+1. Import [pandas](https://pandas.pydata.org/).
+2. [Read data](https://pandas.pydata.org/pandas-docs/stable/getting_started/10min.html#getting-data-in-out) into `DataFrame`.
+3. [Describe](https://www.geeksforgeeks.org/python-pandas-dataframe-describe-method/) and [clean](https://realpython.com/python-data-cleaning-numpy-pandas/) the data.
+4. Scale/fit the data using SciKit-Learn's [sklearn.preprocessing.MinMaxScaler](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html) to the range `[0, 1]`.
+5. Use [pandas.DataFrame.corr](https://www.geeksforgeeks.org/python-pandas-dataframe-corr/) to determine which columns contribute to the variable you're trying to predict; [matplotlib.pyplot.matshow](https://matplotlib.org/3.1.1/api/_as_gen/matplotlib.pyplot.matshow.html) lets you visualize the contributions of each attribute to the predicted value.  (Prefer feeding in the normalized data from step 4.)
